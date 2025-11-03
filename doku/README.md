@@ -1,2 +1,4 @@
 ﻿Zuerst habe ich das repo gecloned und geschaut was es überhaupt ist.
-Danach habe ich ein Dockerfile hinzugefügt.
+Dockerfile hinzugefügt.
+ci.yml und cd.yml hinzugefügt
+
